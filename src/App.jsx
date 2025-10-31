@@ -18,7 +18,7 @@ const tours = [
     title: "Marrakech Market Adventures",
     desc:
       "Spice-scented alleys, handwoven textiles, and bargaining like your grandma taught you — culture-heavy day trips.",
-    img: "https://eu-central.storage.cloudconvert.com/tasks/e98ac178-8c08-4e8c-a5e2-c733db10a9ea/5f4b6374fc39a19dee2802baba65536e.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20251029%2Ffra%2Fs3%2Faws4_request&X-Amz-Date=20251029T164538Z&X-Amz-Expires=86400&X-Amz-Signature=0cdc5b5d3c1a25334a0618d38f67bdbd7ee7e354566ff4ea53e23707525cffcc&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%225f4b6374fc39a19dee2802baba65536e.webp%22&response-content-type=image%2Fwebp&x-id=GetObject",
+    img: "https://res.klook.com/image/upload/w_1265,h_785,c_fill,q_85/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/oloafiarkxljbwgekgsc.webp",
   },
   {
     id: "bali",
@@ -385,7 +385,7 @@ export default function App() {
         </section>
 
         {/* New: Customer Stories (converts via social proof) */}
-        <section id="stories" className="bg-gradient-to-tr from-indigo-50 to-white py-12">
+        <section id="stories" className="bg-linear-to-tr from-indigo-50 to-white py-12">
           <div className="container mx-auto px-6">
             <h2 className="text-3xl font-extrabold mb-6">Customer Stories</h2>
             <p className="text-gray-600 max-w-2xl">Real people. Short quotes. Photos. Trust builds bookings.</p>
@@ -472,7 +472,7 @@ export default function App() {
                 transition={{ delay: idx * 0.08 }}
               >
                 <img src={g.img} alt={g.title} className="w-full h-full object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 hover:opacity-100 transition flex items-end">
+                <div className="absolute inset-0 bg-linear-to-t from-black/30 to-transparent opacity-0 hover:opacity-100 transition flex items-end">
                   <div className="p-4 text-white">
                     <div className="font-bold">{g.title}</div>
                     <div className="text-xs">{g.desc}</div>
@@ -508,7 +508,7 @@ export default function App() {
         {/* New: Special Offers strip (converts) */}
         <section id="offers" className="py-8">
           <div className="container mx-auto px-6">
-            <div className="rounded-2xl overflow-hidden relative bg-gradient-to-r from-yellow-400 to-orange-500 text-white p-8 md:flex items-center justify-between">
+            <div className="rounded-2xl overflow-hidden relative bg-linear-to-r from-yellow-400 to-orange-500 text-white p-8 md:flex items-center justify-between">
               <div>
                 <h3 className="text-2xl font-extrabold">Limited Time: 15% off Group Bookings</h3>
                 <p className="mt-2 opacity-90 max-w-xl">Groups of 4+ get a discount. Promote group sales to increase AOV and stable bookings.</p>
@@ -567,7 +567,7 @@ export default function App() {
               </div>
             </form>
 
-            <div className="p-8 rounded-2xl bg-gradient-to-tr from-indigo-600 to-purple-600 text-white flex flex-col justify-center">
+            <div className="p-8 rounded-2xl bg-linear-to-tr from-indigo-600 to-purple-600 text-white flex flex-col justify-center">
               <h3 className="text-2xl font-bold mb-2">Need help planning?</h3>
               <p className="opacity-90">Call us or send a message with local insights included.</p>
               <div className="mt-6">
@@ -585,6 +585,7 @@ export default function App() {
               <div className="text-sm text-gray-600">We design unforgettable local experiences.</div>
             </div>
             <div className="text-sm text-gray-600">© {new Date().getFullYear()} Local Tours. All rights reserved.</div>
+            <div>Contact developer at <a className="font-bold text-blue-700 hover:underline" href="https://www.linkedin.com/in/haile-michael-kindye-15bb36370/">LinkedIn</a> | <a className="font-bold text-blue-700 hover:underline" href="https://x.com/haile_michael12">X</a></div>
           </div>
         </footer>
       </main>
